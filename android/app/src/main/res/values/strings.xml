@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ear Trainer</string>
+    <string name="accessibility_service_description">
+        Ear Trainer sử dụng Accessibility Service để hiển thị bài tập cảm âm khi bạn mở khóa điện thoại.
+        Dữ liệu của bạn không bao giờ bị chia sẻ.
+    </string>
+</resources>

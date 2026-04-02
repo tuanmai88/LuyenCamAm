@@ -1,0 +1,60 @@
+name: ear_trainer
+description: Ear Training Lock Screen App - Luyện cảm âm thông minh
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Audio
+  flutter_soloud: ^2.0.0          # High quality audio engine
+  just_audio: ^0.9.36             # Backup audio player
+  
+  # State management
+  flutter_riverpod: ^2.4.9
+  riverpod_annotation: ^2.3.3
+  
+  # Storage & persistence
+  shared_preferences: ^2.2.2
+  hive_flutter: ^1.1.0
+  hive: ^2.2.3
+  
+  # Lock screen / device management
+  flutter_foreground_task: ^6.1.2
+  device_info_plus: ^9.1.2
+  
+  # UI & animations
+  flutter_animate: ^4.3.0
+  google_fonts: ^6.1.0
+  lottie: ^2.7.0
+  
+  # Permissions
+  permission_handler: ^11.2.0
+  
+  # Utils
+  collection: ^1.18.0
+  equatable: ^2.0.5
+  uuid: ^4.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  build_runner: ^2.4.7
+  riverpod_generator: ^2.3.9
+  hive_generator: ^2.0.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/sounds/
+  fonts:
+    - family: Cinzel
+      fonts:
+        - asset: assets/fonts/Cinzel-Regular.ttf
+        - asset: assets/fonts/Cinzel-Bold.ttf
+          weight: 700
